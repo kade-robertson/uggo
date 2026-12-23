@@ -290,7 +290,7 @@ version = "1.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3a93c47f8a8c331e3df0e7e6fd71e6a123cc3ad386ff110ac928a3299ef2f64c"
 dependencies = [
- "thiserror 2.0.21",
+ "thiserror 1.0.69",
 ]
 
 [[package]]
@@ -485,7 +485,7 @@ dependencies = [
  "cacache",
  "serde",
  "serde_repr",
- "thiserror 2.0.21",
+ "thiserror 1.0.69",
  "ureq 3.6.0",
  "url",
 ]
@@ -519,7 +519,7 @@ version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "10d60334b3b2e7c9d91ef8150abfb6fa4c1c39ebbcf4a81c2e346aad939fee3e"
 dependencies = [
- "thiserror 2.0.21",
+ "thiserror 2.0.22",
 ]
 
 [[package]]
@@ -1130,7 +1130,7 @@ checksum = "bde5057d6143cc94e861d90f591b9303d6716c6b9602309150bd068853c10899"
 dependencies = [
  "hashbrown 0.16.1",
  "portable-atomic",
- "thiserror 2.0.21",
+ "thiserror 2.0.22",
 ]
 
 [[package]]
@@ -1763,7 +1763,7 @@ dependencies = [
  "palette",
  "serde",
  "strum",
- "thiserror 2.0.21",
+ "thiserror 2.0.22",
  "unicode-segmentation",
  "unicode-truncate",
  "unicode-width 0.2.3",
@@ -2425,11 +2425,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.21"
+version = "2.0.22"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e"
+checksum = "7b7327c14fbbaded77b23f1429185cf047428534ba6ca9f748e5cc2dcafc32ba"
 dependencies = [
- "thiserror-impl 2.0.21",
+ "thiserror-impl 2.0.22",
 ]
 
 [[package]]
@@ -2445,9 +2445,9 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.21"
+version = "2.0.22"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
+checksum = "b986a5e7f7af45e778b1dfb9aa98546d812c3bb6b7250d58fefc5014e90b8e7b"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -2564,7 +2564,7 @@ name = "uggo-config"
 version = "0.5.0"
 dependencies = [
  "config-better",
- "thiserror 2.0.21",
+ "thiserror 2.0.22",
 ]
 
 [[package]]
@@ -2576,7 +2576,7 @@ dependencies = [
  "regex",
  "serde",
  "snafu",
- "thiserror 2.0.21",
+ "thiserror 2.0.22",
  "ugg-types",
  "ureq 2.12.1",
 ]
@@ -2593,7 +2593,7 @@ dependencies = [
  "serde",
  "sha2 0.11.3",
  "simd-json",
- "thiserror 2.0.21",
+ "thiserror 2.0.22",
  "ugg-types",
  "ureq 3.6.0",
 ]
